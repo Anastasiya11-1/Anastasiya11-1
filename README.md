@@ -22,4 +22,4 @@ DataLens, Apache Superset
 
 🛠️ Инструменты
 
-MS Excel, MS PowerPoint, Google Docs, Google Sheets, Miro, Яндекс Трекер, Jupyter Notebook, Apache Airflow, Markdown
+MS Excel, MS PowerPoint, Google Docs, Google Sheets, Яндекс Трекер, Jupyter Notebook, Apache Airflow, Markdown
